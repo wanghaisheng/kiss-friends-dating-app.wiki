@@ -105,3 +105,85 @@ The “Longing for Interpersonal Touch Picture Questionnaire”: Development of 
 ![image](https://user-images.githubusercontent.com/2363295/236763211-95b55d47-0ceb-4424-b167-0056b8ae9c5e.png)
 
 
+
+2、 The Relationship between Touch Deprivation and Transdiagnostic Symptoms in Psychiatric Populations
+Master Thesis Neuropsychology
+Utrecht University
+
+Self-report measures
+
+
+This study was part of a larger study. The participants filled out several
+questionnaires: the Longing for Interpersonal Touch Picture Questionnaire (LITPQ; Beßler et
+al., 2020), Spielberger State-Trait-Anxiety-Inventory (STAI-6; Marteau & Bekker, 1992),
+Intolerance of Uncertainty Scale - Short Form (IUS-12; Carleton et al., 2007), World Health
+Organization Qualitiy of Life Questionnaire - BREF (WHOQoL-BREF; Whoqol Group,
+1998), Toronto Alexithymia Scale (TAS-20; Bagby et al., 1994), Cognitive Emotion
+Regulation Questionnaire (CERQ; Garnefski et al., 2001), Rosenberg self-esteem scale
+(RSES; Rosenberg, 1989), Self-Compassion Scale – Short Form (SCS-SF; Raes et al., 2011),
+Free Play in Childhood Scale (Greve et al., 2014), and the Depression, Anxiety and Stress
+Scale - 21 Items (DASS-21; Lovibond et al., 1995). Furthermore, participants answered
+questions about their experience of touch before social distancing and the impact of social
+distancing on their wellbeing and the amount of touch they receive. In the current study, the
+LITPQ, IUS-12, CERQ, and RSES were used.
+
+
+Longing for Interpersonal Touch Picture Questionnaire
+
+The LITPQ (Beßler et al., 2020) is a novel self-report measure of touch deprivation.
+The research on its psychometric properties is limited, but the questionnaire seems to have
+good internal consistency reliability and acceptable convergent validity (Beßler et al., 2020).
+The LITPQ consists of questions regarding touch frequency and touch wish. An example of a
+question regarding touch frequency is: “how many times have you been touched this way by
+a friend?” while showing a picture of people hugging each other. An example of a question
+regarding touch wish is: “how many times did you want to be touched this way by a friend?”
+while showing a picture of people hugging each other. The pictures used are drawn pictures
+consisting of people hugging, stroking, kissing, randomly touching, holding each other, and
+shaking hands. Participants were asked to answer questions about these kinds of touch with
+different interaction partners, namely a romantic partner, child, parent, grandchild, friend,
+acquaintance, and stranger. We used an adapted version of the LITPQ where participants
+were able to indicate their touch frequency and touch wish on a visual analogue scale ranging
+from 0 (i.e. there is a lack of touch frequency or touch wish) to 100 (i.e. there is a lot of touch
+frequency or touch wish). A Dutch translation of the LITPQ was used in the current study.
+Touch deprivation was calculated by dividing touch wish by touch frequency, meaning a
+higher score is indicative of a higher amount of touch deprivation. Specifically, values higher
+than 1 indicate touch deprivation (Beßler et al., 2020). A score of 0 is interpreted as a perfect
+balance between touch frequency and touch wish, meaning someone is touch satisfied.
+
+Rosenberg self-esteem scale
+
+The RSES (Rosenberg, 1989) is a self-report measure to assess self-esteem. Studies
+have shown a satisfactory convergent and discriminant validity and internal consistency
+reliability (Gómez-Lugo et al., 2016; Sinclair et al., 2010). In the current study, a Dutch
+translation was used, which has also shown high internal consistency reliability and
+congruent validity (Franck et al., 2008). The RSES contains 10 items which are scored on a
+4-point Likert scale (0 = strongly disagree up to 3 = strongly agree). Items 2, 6, 8, and 9 were
+reversed. The total score ranges from 0 to 30, with a higher score being indicative of a higher
+self-esteem.
+
+Cognitive Emotion Regulation Questionnaire
+
+The CERQ (Garnefski et al., 2001) is a Dutch self-report measure of emotion
+regulation strategies. Studies have found good internal consistency reliability, acceptable testretest reliability, and satisfactory convergent, criterion, and construct validity (Garnefski et
+al., 2001; Ireland et al., 2017). The CERQ contains 36 items and 9 subscales: self-blame,
+acceptance, rumination, positive refocusing, refocus on planning, positive reappraisal, putting
+into perspective, catastrophizing, and blaming others (Garnefski et al., 2001). However,Garnefski et al. (2001) also found a one-factor model with a high reliability. This total score
+can be defined as the total use of cognitive emotion regulation strategies. In the current study,
+this total score was used. Positive items (e.g. from the subscales positive refocusing, positive
+reappraisal, putting into perspective, refocus on planning and acceptance) were reversed,
+making a higher score indicative of more emotion dysregulation. Scores are on a 5-point
+Likert scale (1 = almost never up to 5 = almost always) and total scores range from 36 to 180.
+
+Intolerance of Uncertainty Scale - Short Form
+
+The IUS-12 (Carleton et al., 2007) is a self-report measure of intolerance of
+uncertainty. Studies have found good internal consistency reliability (Carleton et al., 2007;
+Huntley et al., 2020) and factor structure (Roma & Hope, 2017). In the present study, a Dutch
+translation of the IUS-12 was used. The Dutch IUS has been found to have a satisfactory
+internal consistency reliability and test-retest reliability (de Bruin et al., 2006; Helsen et al.,
+2013). The questionnaire contains 12 items. The questions are all on a 5 point likert scale (1 =
+strongly Disagree up to 5 = strongly agree) and produce a total score, a prospective anxiety
+subscale, and an inhibitory anxiety subscale. In the current study, the total score was used,
+which can range from 12 to 60. A higher score is indicative of a higher amount of intolerance
+of uncertainty. 
+
