@@ -98,3 +98,10 @@ The Sexual Desire Inventory SDI-2 (Spector et al.,
 1996; German version: Kuhn, Koenig, Donoghue, Hillecke, & Warth, 2014) was used to test for discriminate validity of the LITPQ. It consists of 10 items and measures sexual desire considering the dimensions desire with interaction and desire without interaction. Higher outcome values indicate higher sexual desire. Unfortunately, due to a technical error, one item of the SDI-2 was missing in the online survey. Also, 10 participants did not fill out the SDI-2.
 
 
+
+The “Longing for Interpersonal Touch Picture Questionnaire”: Development of a new measurement for touch perception
+
+
+![image](https://user-images.githubusercontent.com/2363295/236763211-95b55d47-0ceb-4424-b167-0056b8ae9c5e.png)
+
+
