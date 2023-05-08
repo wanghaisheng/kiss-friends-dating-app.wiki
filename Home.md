@@ -18,7 +18,9 @@ https://pubmed.ncbi.nlm.nih.gov/31452194/
 
 https://studenttheses.uu.nl/bitstream/handle/20.500.12932/43170/Final%20Version%20Femke%20Claas%20Master%27s%20Thesis.pdf?sequence=1&isAllowed=y
 
+Affective touch perception and longing for touch during the COVID-19 pandemic
 
+https://www.nature.com/articles/s41598-022-07213-4#Bib1
 
 
 
